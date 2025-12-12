@@ -32,8 +32,24 @@ function App() {
     <div className="min-h-screen bg-gradient-to-b from-white to-blue-50 text-gray-800">
       <Navbar></Navbar>
       <FloatingWhatsapp />;
-      <div>
-        <img className="pt-10" src="/image/Banner 1.jpg" alt="background" />
+      <div className="relative w-full">
+        {/* Gambar */}
+        <img src="/image/Banner 1.jpg" alt="Banner" className="w-full h-auto" />
+
+        {/* Button */}
+        <button
+          className="
+          absolute 
+          bottom-5                 /* posisinya 5 dari bawah */
+          left-1/2                 /* di tengah */
+          -translate-x-1/2         /* bener2 center */
+          bg-white 
+          px-5 py-2 
+          rounded-full 
+          shadow-md"
+        >
+          Shop Now
+        </button>
       </div>
       {/* ✅ Hero Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20 pb-12 sm:pb-16 text-center">
@@ -55,13 +71,12 @@ function App() {
           </p>
 
           <button
-  onClick={() => setIsGalleryOpen(true)}
-  className="btn-creamy flex items-center justify-center group mx-auto text-sm sm:text-base"
->
-  Explore Collection
-  <ChevronRight className="ml-2 w-4 sm:w-5 h-4 sm:h-5 group-hover:translate-x-1 transition-transform" />
-</button>
-
+            onClick={() => setIsGalleryOpen(true)}
+            className="btn-creamy flex items-center justify-center group mx-auto text-sm sm:text-base"
+          >
+            Explore Collection
+            <ChevronRight className="ml-2 w-4 sm:w-5 h-4 sm:h-5 group-hover:translate-x-1 transition-transform" />
+          </button>
         </div>
       </section>
       {/* ✅ Koleksi */}
@@ -92,8 +107,7 @@ function App() {
         <div
           key={activeCategory}
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"
-        >
-        </div>
+        ></div>
       </section>
       {/* ✅ About */}
       <section id="about" className="py-16 sm:py-20 mt-10 sm:mt-20">
@@ -192,10 +206,8 @@ function App() {
             <h3 className="text-2xl font-bold text-center mb-6 text-blue-600">
               Our Gallery
             </h3>
-
-            
-              </div>
-            </div>
+          </div>
+        </div>
       )}
     </div>
   );
