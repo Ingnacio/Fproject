@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes gradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+}
+
+
+.animate-gradient {
+  background: linear-gradient(90deg, #2563eb, #3b82f6, #60a5fa, #2563eb);
+  background-size: 300% 300%;
+  animation: gradient 3s ease infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s ease-out forwards;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.wa-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+
+  background: #f6f6f6;       /* warna hijau WhatsApp */
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;       /* bikin bulat */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: 0.2s;
+}
+
+.wa-float:hover {
+  transform: scale(1.1);
+}
+
+.wa-float img {
+  width: 32px;
+  height: 32px;
+}
+
+.hover-creamy {
+  color: #333;
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.hover-creamy:hover {
+  color: #E4DCD1;
+}
+
+.hover-creamy-black {
+  color:#333;
+  transition: color 0.3 ease;
+  cursor: pointer;
+}
+
+.hover-creamy-black:hover {
+  color:#736964;
+}
+
+.logo-baloo {
+  font-family: 'Baloo 2', cursive;
+}
+
+.text-creamy {
+  color: #BFA68F;
+}
+
+.btn-creamy {
+  background-color: #ccbaa3; /* warna utama button */
+  color: white; /* teks awal putih */
+  padding: 0.75rem 2rem; /* px-6 py-3 */
+  border-radius: 9999px; /* rounded-full */
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: background-color 0.3s, color 0.3s, transform 0.3s; /* tambahkan color */
+}
+
+.btn-creamy:hover {
+  background-color: #ffffff; /* background jadi putih */
+  color: #ccbaa3; /* teks jadi creamy */
+  transform: scale(1.05);
+}
+
+
