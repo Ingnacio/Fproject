@@ -1,5 +1,3 @@
-import whatsapp from "../IMG/whatsapp.svg"
-
 function FloatingWhatsapp() {
   return (
     <a
@@ -8,7 +6,7 @@ function FloatingWhatsapp() {
       rel="noopener noreferrer"
       className="wa-float"
     >
-      <img src={whatsapp} alt="WhatsApp" />
+      <img src="./public/image/whatsapp.svg" alt="WhatsApp" />
     </a>
   );
 }

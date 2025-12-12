@@ -1,12 +1,6 @@
 import { useState, useEffect} from "react";
 import { ChevronRight} from "lucide-react";
 import Navbar from "./Komposisi/Navbar";
-import BabyCokelat from "./IMG/Bayi Cokelat.png";
-import BoysKoko from "./IMG/Boys Koko.png";
-import GirlsPink from "./IMG/Girls Pink.png";
-import BabyJapanese from "./IMG/Baby Japanese.png";
-import BabyTidur from "./IMG/Bayi Tidur.png";
-import BBN0 from "./IMG/BBN0$.png";
 import FloatingWhatsapp from "./Komposisi/FloatingWhatsapp";
 import './index.css'
 
@@ -33,62 +27,6 @@ function App() {
     }, 4000);
     return () => clearInterval(interval);
   }, []);
-
-  const clothes = [
-    {
-      id: 1,
-      category: "Baby",
-      name: "Sleepsuit Zipper",
-      price: "$49.99",
-      image: BabyCokelat ,
-      badge: "Best Seller",
-    },
-    {
-      id: 2,
-      category: "Boys",
-      name: "Koko Dress",
-      price: "$79.99",
-      image: BoysKoko,
-      badge: "New",
-    },
-    {
-      id: 3,
-      category: "Girls",
-      name: "Pink Tutu Dress",
-      price: "$89.99",
-      image: GirlsPink ,
-      badge: "Top Pick",
-    },
-    {
-      id: 4,
-      category: "Girls",
-      name: "Ruffle",
-      price: "$69.99",
-      image: BabyJapanese,
-      badge: "Must Have",
-    },
-    {
-      id: 5,
-      category: "Baby",
-      name: "Basic Kimono",
-      price: "$99.99",
-      image: BabyTidur,
-      badge: "Featured",
-    },
-    {
-      id: 6,
-      category: "Baby",
-      name: "Stylish Cap",
-      price: "$29.99",
-      image: BBN0 ,
-      badge: "Trending",
-    },
-  ];
-
-  const filteredClothes =
-    activeCategory === "all"
-      ? clothes
-      : clothes.filter((item) => item.category === activeCategory);
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-white to-blue-50 text-gray-800">
@@ -155,14 +93,6 @@ function App() {
           key={activeCategory}
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"
         >
-          {filteredClothes.map((item, index) => (
-            <ClothCard
-              key={item.id}
-              item={item}
-              delay={String(index * 100)}
-              isVisible={isVisible}
-            />
-          ))}
         </div>
       </section>
       {/* ✅ About */}
@@ -263,105 +193,15 @@ function App() {
               Our Gallery
             </h3>
 
-            {/* 🔹 Kontainer galeri dengan scroll */}
-            <div className="max-h-[80vh] overflow-y-auto pr-2">
-              <div className="grid grid-cols-3 gap-4">
-                {[
-                  BabyCokelat,
-                  BoysKoko,
-                  GirlsPink,
-                  BabyJapanese,
-                  BabyTidur,
-                  BBN0,
-                  GirlsPink,
-                  BabyJapanese,
-                  BabyCokelat,
-                  BoysKoko,
-                  BabyTidur,
-                  BBN0,
-                  GirlsPink,
-                  BabyJapanese,
-                  BabyCokelat,
-                  BoysKoko,
-                  GirlsPink,
-                  BabyTidur,
-                  BBN0,
-                  BabyJapanese,
-                  BabyCokelat,
-                  BoysKoko,
-                  GirlsPink,
-                  BabyJapanese,
-                ].map((src, i) => (
-                  <img
-                    key={i}
-                    src={src}
-                    alt={`Gallery ${i + 1}`}
-                    className="rounded-xl w-full aspect-square object-cover hover:scale-105 transition-transform"
-                  />
-                ))}
+            
               </div>
             </div>
-          </div>
-        </div>
       )}
     </div>
   );
 }
 
-/* ✅ Komponen ClothCard */
-interface ClothItem {
-  id: number;
-  category: string;
-  name: string;
-  price: string;
-  image: string;
-  badge: string;
-}
 
-interface ClothCardProps {
-  item: ClothItem;
-  delay: string;
-  isVisible: boolean;
-}
-
-function ClothCard({ item, delay, isVisible }: ClothCardProps) {
-  const [isHovered, setIsHovered] = useState(false);
-
-  // 👇 Bagian return kamu taruh di sini
-  return (
-
-    <div
-      className={`bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all duration-300 animate-fade-in-up ${
-        !isVisible ? "opacity-0" : "opacity-100"
-      }`}
-      style={{ animationDelay: `${delay}ms` }}
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
-    >
-      <div className="relative overflow-hidden bg-gray-200 h-56 sm:h-64">
-        <img
-          src={item.image}
-          alt={item.name}
-          className={`w-full h-full object-cover transition-transform duration-300 ${
-            isHovered ? "scale-110" : "scale-100"
-          }`}
-        />
-        <div className="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm font-semibold">
-          {item.badge}
-        </div>
-      </div>
-
-      <div className="p-4 sm:p-6">
-        <h3 className="text-base sm:text-lg font-bold mb-2">{item.name}</h3>
-        <div className="flex justify-between items-center">
-          <span className="text-lg sm:text-2xl font-bold text-blue-600">
-            {item.price}
-          </span>
-        </div>
-      </div>
-    </div>
-  );
-}
 
 export default App;
 

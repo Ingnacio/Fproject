@@ -1,5 +1,4 @@
 import { useState, useRef, useEffect } from "react";
-import Shopicon from "../IMG/Shop_logo.svg";
 import "../index.css";
 
 function Navbar() {
@@ -143,7 +142,7 @@ function Navbar() {
                 className="p-1.5"
               >
                 <img
-                  src={Shopicon}
+                  src="/public/image/Shopee_logo.svg"
                   className="w-6 h-6 object-contain"
                   alt="Shop"
                 />
