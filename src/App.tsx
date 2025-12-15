@@ -39,20 +39,31 @@ function App() {
         {/* Button */}
         <button
           className="
-          absolute 
-          bottom-5                 /* posisinya 5 dari bawah */
-          left-1/2                 /* di tengah */
-          -translate-x-1/2         /* bener2 center */
-          bg-white 
-          px-5 py-2 
-          rounded-full 
-          shadow-md"
+          absolute
+          top-1/2
+          left-1/2
+          -translate-x-1/2
+          -translate-y-1/2
+          bg-[#E4DCD1] rounded-full shadow-md
+          px-4 py-2 text-sm
+          md:px-12 md:py-3 md:text-lg
+          hidden md:block
+          font-semibold
+          logo-baloo"
         >
-          Shop Now
+          <a href="#hero">CLICK ME</a>
         </button>
       </div>
       {/* ✅ Hero Section */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20 pb-12 sm:pb-16 text-center">
+      <section
+        id="hero"
+        className="min-h-screen
+          flex items-center justify-center
+          max-w-7xl mx-auto
+          px-4 sm:px-6 lg:px-8
+          pt-16 sm:pt-20
+          text-cente"
+      >
         <div
           className={`transition-all duration-1000 ${
             isVisible ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
