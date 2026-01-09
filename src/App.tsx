@@ -54,42 +54,67 @@ function App() {
           <a href="#hero">CLICK ME</a>
         </button>
       </div>
-      {/* ✅ Hero Section */}
-      <section
-        id="hero"
-        className="min-h-screen
-          flex items-center justify-center
-          max-w-7xl mx-auto
-          px-4 sm:px-6 lg:px-8
-          pt-16 sm:pt-20
-          text-cente"
+          {/* ✅ Hero Section */}
+<section
+  id="hero"
+  className="min-h-screen px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20"
+>
+  <div
+    className="
+      max-w-7xl mx-auto min-h-screen
+      flex flex-col md:flex-row
+      items-center
+      justify-between
+      gap-10
+    "
+  >
+    {/* 🔹 KIRI – HERO CONTENT */}
+    <div
+      className={`max-w-xl transition-all duration-1000 text-center md:text-left ${
+        isVisible
+          ? "translate-y-0 opacity-100"
+          : "translate-y-10 opacity-0"
+      }`}
+    >
+      <h1 className="text-3xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight">
+        Selembut Kulit
+        <span className="block text-creamy mt-2 transition-all duration-700 ease-in-out">
+          {words[index]}
+        </span>
+      </h1>
+
+      <p className="text-sm sm:text-lg text-gray-600 mb-8">
+        Pakaian bayi yang lembut di kulit, nyaman dipakai, dan manis
+        dipandang — sempurna untuk setiap momen kecil si buah hati.
+      </p>
+
+      <button
+        className="btn-creamy flex items-center group mx-auto md:mx-0"
       >
-        <div
-          className={`transition-all duration-1000 ${
-            isVisible ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
-          }`}
-        >
-          <h1 className="text-3xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight">
-            Selembut Kulit
-            <span className="block text-creamy mt-2 transition-all duration-700 ease-in-out">
-              {words[index]}
-            </span>
-          </h1>
+        <a href="#collection">Explore Collection</a>
+        <ChevronRight className="ml-2 w-4 sm:w-5 h-4 sm:h-5 group-hover:translate-x-1 transition-transform" />
+      </button>
+    </div>
 
-          <p className="text-sm sm:text-lg text-gray-600 mb-8 max-w-xl mx-auto px-2">
-            Pakaian bayi yang lembut di kulit, nyaman dipakai, dan manis
-            dipandang — sempurna untuk setiap momen kecil si buah hati.
-          </p>
+    {/* 🔹 KANAN – HERO IMAGE */}
+    <div
+      className={`w-full md:w-1/2 transition-all duration-1000 ${
+        isVisible
+          ? "translate-x-0 opacity-100"
+          : "translate-x-10 opacity-0"
+      }`}
+    >
+      <img
+        src="/image/Bayi-Hero.png"
+        alt="Baby Clothes"
+        className="w-full max-w-md mx-auto md:mx-0 object-contain"
+      />
+    </div>
+  </div>
+</section>
 
-          <button
-            onClick={() => setIsGalleryOpen(true)}
-            className="btn-creamy flex items-center justify-center group mx-auto text-sm sm:text-base"
-          >
-            Explore Collection
-            <ChevronRight className="ml-2 w-4 sm:w-5 h-4 sm:h-5 group-hover:translate-x-1 transition-transform" />
-          </button>
-        </div>
-      </section>
+
+
       {/* ✅ Koleksi */}
       <section
         id="collection"
