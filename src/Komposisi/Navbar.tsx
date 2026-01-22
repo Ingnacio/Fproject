@@ -142,7 +142,7 @@ function Navbar() {
                 className="p-1.5"
               >
                 <img
-                  src="/public/image/Shop_logo.svg"
+                  src="/image/Shop_logo.svg"
                   className="w-6 h-6 object-contain"
                   alt="Shop"
                 />

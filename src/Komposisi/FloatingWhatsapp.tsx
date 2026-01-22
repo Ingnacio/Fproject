@@ -6,7 +6,7 @@ function FloatingWhatsapp() {
       rel="noopener noreferrer"
       className="wa-float"
     >
-      <img src="./public/image/whatsapp.svg" alt="WhatsApp" />
+      <img src="/image/whatsapp.svg" alt="WhatsApp" />
     </a>
   );
 }
