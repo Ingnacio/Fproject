@@ -99,7 +99,7 @@ function Navbar() {
                     className="flex items-center gap-3 w-full text-left px-4 py-2 hover:bg-blue-50"
                   >
                     <img
-                      src="/public/image/shopee_logo.svg"
+                      src="/image/shopee-icon.svg"
                       className="w-6 h-auto object-contain"
                     />
                     Shopee
@@ -111,7 +111,7 @@ function Navbar() {
                     className="flex items-center gap-3 w-full text-left px-4 py-2 hover:bg-blue-50"
                   >
                     <img
-                      src="/public/image/tokped_logo.svg"
+                      src="/image/tokpedia.svg"
                       className="w-6 h-auto object-contain"
                     />
                     Tokopedia
@@ -123,7 +123,7 @@ function Navbar() {
                     className="flex items-center gap-3 w-full text-left px-4 py-2 hover:bg-blue-50"
                   >
                     <img
-                      src="/public/image/lazada_logo.svg"
+                      src="/image/lazada-2019-.svg"
                       className="w-6 h-auto object-contain"
                     />
                     Lazada
@@ -157,7 +157,7 @@ function Navbar() {
                     className="flex items-center gap-3 px-4 py-2 hover:bg-blue-50 w-full"
                   >
                     <img
-                      src="/public/image/shopee_logo.svg"
+                      src="/image/shopee-icon.svg"
                       className="w-6 h-6 object-contain"
                     />
                     Shopee
@@ -169,7 +169,7 @@ function Navbar() {
                     className="flex items-center gap-3 px-4 py-2 hover:bg-blue-50 w-full"
                   >
                     <img
-                      src="/public/image/tokped_logo.svg"
+                      src="/image/tokpedia.svg"
                       className="w-5 h-5 object-contain"
                     />
                     Tokopedia
@@ -181,7 +181,7 @@ function Navbar() {
                     className="flex items-center gap-3 px-4 py-2 hover:bg-blue-50 w-full"
                   >
                     <img
-                      src="/public/image/lazada_logo.svg"
+                      src="/image/lazada-2019-.svg"
                       className="w-6 h-6 object-contain"
                     />
                     Lazada
